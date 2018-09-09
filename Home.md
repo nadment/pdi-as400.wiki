@@ -1,3 +1,7 @@
-Welcome to the pdi-as400 wiki!
+Insert the job entry on the canvas.
 
-![Image](https://github.com/nadment/pdi-as400/blob/master/core/src/main/resources/as400command.svg)
+![Image](https://raw.githubusercontent.com/nadment/pdi-as400/master/documentation/screenshot-pdi-as400-job.png)
+
+Enter the information in the job entry fields.
+
+![Image](https://raw.githubusercontent.com/nadment/pdi-as400/master/documentation/screenshot-pdi-as400-dialog.png)
